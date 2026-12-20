@@ -3,8 +3,10 @@ from pathlib import Path
 
 ENTRY = (
     "1 star: its bedside glow is lovely until 6:30, when it shrieks like "
-    "I owe it money and the snooze button negotiates in 9-minute loans."
+    "I owe it rent and the snooze button refinances in 9-minute loans."
 )
+
+assert len(ENTRY) <= 140, f"entry is {len(ENTRY)} chars, gate is 140"
 
 
 def main() -> None:
