@@ -8,4 +8,4 @@ A one-line alarm clock review for the make.fun bounty "Funniest One-Line Alarm C
 
 Entry:
 
-> 1 star: its bedside glow is lovely until 6:30, when it shrieks like I owe it money and the snooze button negotiates in 9-minute loans.
+> 1 star: its bedside glow is lovely until 6:30, when it shrieks like I owe it rent and the snooze button refinances in 9-minute loans.
